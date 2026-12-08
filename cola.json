@@ -1,13 +1,4 @@
 {
  "base_url": "https://rafasutton5-rgb.github.io/clickflow-ig/posts",
- "posts": [
-  {
-   "slug": "00-prueba",
-   "fecha": "2026-12-08",
-   "slides": 6,
-   "caption": "Esta cuenta la manejan 4 agentes de IA. Uno decide los temas, otro escribe y diseña, otro publica y otro mide qué funcionó.\n\nUna persona revisa todo antes de que salga. Así trabajamos también con nuestros clientes: la IA hace el trabajo repetitivo y una persona decide.\n\nVamos a contar aquí cómo nos va, con números reales.\n\n#automatizacion #inteligenciaartificial #pymesmexico #emprendedoresmexicanos #marketingdigital",
-   "requiere_permiso": false,
-   "permiso_otorgado": null
-  }
- ]
+ "posts": []
 }
