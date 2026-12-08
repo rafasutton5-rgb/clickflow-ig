@@ -10,17 +10,6 @@
    "permiso_otorgado": null
   },
   {
-   "slug": "08-mientras-dormias",
-   "fecha": "2026-12-11",
-   "tipo": "reel",
-   "video": "reel.mp4",
-   "portada": "portada.jpg",
-   "caption": "A las 2 de la mañana nadie de tu equipo contesta. Tu tienda sí puede.\n\nPantalla recreada con datos de ejemplo.\n\n#ecommercemexico #automatizacion",
-   "etiqueta_ia": true,
-   "requiere_permiso": false,
-   "permiso_otorgado": null
-  },
-  {
    "slug": "09-si-el-bot-contesta-mal",
    "fecha": "2026-12-14",
    "slides": 7,
