@@ -19,6 +19,14 @@
    "etiqueta_ia": true,
    "requiere_permiso": false,
    "permiso_otorgado": null
+  },
+  {
+   "slug": "09-si-el-bot-contesta-mal",
+   "fecha": "2026-12-14",
+   "slides": 7,
+   "caption": "La pregunta que más nos hacen antes de poner un bot en una tienda.\n\nUn bot sin límites es un riesgo. Uno con límites claros contesta lo de siempre y le pasa a tu equipo lo que importa.\n\n#atencionalcliente #inteligenciaartificial",
+   "requiere_permiso": false,
+   "permiso_otorgado": null
   }
  ]
 }
