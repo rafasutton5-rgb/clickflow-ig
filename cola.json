@@ -27,6 +27,14 @@
    "permiso_otorgado": null
   },
   {
+   "slug": "14-diccionario",
+   "fecha": "2026-12-14",
+   "slides": 6,
+   "caption": "Cinco frases que se oyen en cualquier oficina y lo que de verdad quieren decir.\n\n¿Cuál falta?\n\n#pymesmexico #oficina",
+   "requiere_permiso": false,
+   "permiso_otorgado": null
+  },
+  {
    "slug": "09-si-el-bot-contesta-mal",
    "fecha": "2026-12-15",
    "slides": 7,
