@@ -18,6 +18,15 @@
    "permiso_otorgado": null
   },
   {
+   "slug": "13-lunes-7am",
+   "fecha": "2026-12-11",
+   "tipo": "imagen",
+   "slides": 1,
+   "caption": "Lunes, 7:00 a.m. Antes de abrir la oficina, esto ya pasó solo.\n\nPantalla recreada con datos de ejemplo.\n\n#pymesmexico #automatizacion",
+   "requiere_permiso": false,
+   "permiso_otorgado": null
+  },
+  {
    "slug": "09-si-el-bot-contesta-mal",
    "fecha": "2026-12-15",
    "slides": 7,
