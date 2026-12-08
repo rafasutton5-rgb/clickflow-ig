@@ -1,4 +1,16 @@
 {
  "base_url": "https://rafasutton5-rgb.github.io/clickflow-ig/posts",
- "posts": []
+ "posts": [
+  {
+   "slug": "prueba-reel",
+   "fecha": "2026-12-08",
+   "tipo": "reel",
+   "video": "reel.mp4",
+   "portada": "portada.jpg",
+   "caption": "Prueba técnica del publicador. No se publica.",
+   "etiqueta_ia": true,
+   "requiere_permiso": false,
+   "permiso_otorgado": null
+  }
+ ]
 }
