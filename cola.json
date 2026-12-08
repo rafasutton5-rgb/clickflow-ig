@@ -10,6 +10,14 @@
    "permiso_otorgado": null
   },
   {
+   "slug": "12-en-vez-de",
+   "fecha": "2026-12-10",
+   "slides": 5,
+   "caption": "La misma pregunta, dos respuestas. Una cierra la venta y la otra la manda a la competencia.\n\nConversaciones recreadas con datos de ejemplo.\n\n#ecommercemexico #atencionalcliente",
+   "requiere_permiso": false,
+   "permiso_otorgado": null
+  },
+  {
    "slug": "09-si-el-bot-contesta-mal",
    "fecha": "2026-12-15",
    "slides": 7,
