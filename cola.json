@@ -27,6 +27,17 @@
    "permiso_otorgado": null
   },
   {
+   "slug": "10-dejar-mi-excel-v2",
+   "fecha": "2026-12-15",
+   "tipo": "reel",
+   "video": "reel.mp4",
+   "portada": "portada.jpg",
+   "caption": "No tienes que cambiar de sistema para automatizar. Tu Excel o tu Sheets se quedan; lo que cambia es quién los llena.\n\n#pymesmexico #automatizacion",
+   "etiqueta_ia": true,
+   "requiere_permiso": false,
+   "permiso_otorgado": null
+  },
+  {
    "slug": "16-excel-bueno",
    "fecha": "2026-12-16",
    "tipo": "imagen",
