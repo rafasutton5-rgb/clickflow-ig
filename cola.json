@@ -36,14 +36,6 @@
    "permiso_otorgado": null
   },
   {
-   "slug": "17-reporte-208",
-   "fecha": "2026-12-17",
-   "slides": 5,
-   "caption": "4 horas a la semana son 208 al año: 26 días de trabajo armando el mismo reporte.\n\nSi los pasos siempre son iguales, se puede armar solo.\n\n#pymesmexico #automatizacion",
-   "requiere_permiso": false,
-   "permiso_otorgado": null
-  },
-  {
    "slug": "18-cobranza-sola",
    "fecha": "2026-12-18",
    "slides": 5,
@@ -56,6 +48,14 @@
    "fecha": "2026-12-21",
    "slides": 7,
    "caption": "La pregunta que más nos hacen antes de poner un bot en una tienda.\n\nUn bot sin límites es un riesgo. Uno con límites claros contesta lo de siempre y le pasa a tu equipo lo que importa.\n\n#atencionalcliente #inteligenciaartificial",
+   "requiere_permiso": false,
+   "permiso_otorgado": null
+  },
+  {
+   "slug": "17-reporte-208",
+   "fecha": "2026-12-22",
+   "slides": 5,
+   "caption": "4 horas a la semana son 208 al año: 26 días de trabajo armando el mismo reporte.\n\nSi los pasos siempre son iguales, se puede armar solo.\n\n#pymesmexico #automatizacion",
    "requiere_permiso": false,
    "permiso_otorgado": null
   }
