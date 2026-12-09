@@ -27,14 +27,6 @@
    "permiso_otorgado": null
   },
   {
-   "slug": "09-si-el-bot-contesta-mal",
-   "fecha": "2026-12-15",
-   "slides": 7,
-   "caption": "La pregunta que más nos hacen antes de poner un bot en una tienda.\n\nUn bot sin límites es un riesgo. Uno con límites claros contesta lo de siempre y le pasa a tu equipo lo que importa.\n\n#atencionalcliente #inteligenciaartificial",
-   "requiere_permiso": false,
-   "permiso_otorgado": null
-  },
-  {
    "slug": "16-excel-bueno",
    "fecha": "2026-12-16",
    "tipo": "imagen",
@@ -56,6 +48,14 @@
    "fecha": "2026-12-18",
    "slides": 5,
    "caption": "La cobranza no falla por falta de ganas. Falla porque depende de que alguien se acuerde.\n\nFechas de ejemplo.\n\n#cobranza #pymesmexico",
+   "requiere_permiso": false,
+   "permiso_otorgado": null
+  },
+  {
+   "slug": "09-si-el-bot-contesta-mal",
+   "fecha": "2026-12-21",
+   "slides": 7,
+   "caption": "La pregunta que más nos hacen antes de poner un bot en una tienda.\n\nUn bot sin límites es un riesgo. Uno con límites claros contesta lo de siempre y le pasa a tu equipo lo que importa.\n\n#atencionalcliente #inteligenciaartificial",
    "requiere_permiso": false,
    "permiso_otorgado": null
   }
