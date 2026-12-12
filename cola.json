@@ -14,7 +14,7 @@
    "fecha": "2026-12-11",
    "tipo": "imagen",
    "slides": 1,
-   "caption": "Lunes, 7:00 a.m. Antes de abrir la oficina, esto ya pasó solo.\n\nPantalla recreada con datos de ejemplo.\n\n#pymesmexico #automatizacion",
+   "caption": "Lunes, 7:00 a.m. Antes de que alguien llegue a la oficina, el reporte, la cobranza y la revisión ya están hechos.\n\nEl reporte de ventas de la semana le llega solo a dirección. Los clientes con pagos vencidos reciben su recordatorio. Y la estimación de un contratista que no cuadra con el contrato ya está marcada para revisarla.\n\nNadie lo hizo a mano. Son tres automatizaciones que corren sobre los archivos que la empresa ya usaba.\n\n¿Cuál de las tres te quitaría más horas? Dinos en comentarios.\n\nPantalla recreada con datos de ejemplo.\n\n#pymesmexico #automatizacion #reportedeventas",
    "requiere_permiso": false,
    "permiso_otorgado": null
   },
@@ -22,7 +22,7 @@
    "slug": "14-diccionario",
    "fecha": "2026-12-14",
    "slides": 6,
-   "caption": "Cinco frases que se oyen en cualquier oficina y lo que de verdad quieren decir.\n\n¿Cuál falta?\n\n#pymesmexico #oficina",
+   "caption": "\"Ya casi sale el contenedor\" casi nunca quiere decir eso. Cinco frases de oficina, traducidas.\n\nTodas salen del mismo lugar: datos que viven en el Excel de una sola persona, pasos que se hacen a mano y clientes que se quedan esperando respuesta.\n\nDesliza hasta la última y mándasela a quien la dice.\n\n#pymesmexico #oficina #automatizacion",
    "requiere_permiso": false,
    "permiso_otorgado": null
   },
@@ -32,7 +32,7 @@
    "tipo": "reel",
    "video": "reel.mp4",
    "portada": "portada.jpg",
-   "caption": "No tienes que cambiar de sistema para automatizar. Tu Excel o tu Sheets se quedan; lo que cambia es quién los llena.\n\n#pymesmexico #automatizacion",
+   "caption": "Tu Excel se queda. Lo que cambia es quién lo llena.\n\nPara automatizar tu empresa no hace falta cambiar de sistema. Los pedidos entran solos a tu hoja de Excel o Google Sheets, las alertas te llegan por WhatsApp y el reporte se arma con esos mismos datos.\n\n¿Qué hoja mueve tu empresa? Dinos en comentarios.\n\n#automatizacion #excel #pymesmexico",
    "etiqueta_ia": true,
    "requiere_permiso": false,
    "permiso_otorgado": null
@@ -42,7 +42,7 @@
    "fecha": "2026-12-16",
    "tipo": "imagen",
    "slides": 1,
-   "caption": "Si en tu empresa existe \"el Excel bueno\", ya sabes cuál es el problema.\n\n#excel #pymesmexico",
+   "caption": "final_final_v3 (2).xlsx. Si en tu empresa alguien pregunta por \"el Excel bueno\", tienen cinco versiones de la misma cifra.\n\nPasa cuando cada quien llena su copia a mano y la manda por WhatsApp. Se arregla con una sola hoja que se llena sola y que todos leen.\n\nMándaselo a tu grupo de administración.\n\n#excel #pymesmexico #automatizacion",
    "requiere_permiso": false,
    "permiso_otorgado": null
   },
@@ -52,7 +52,7 @@
    "tipo": "reel",
    "video": "reel.mp4",
    "portada": "portada.jpg",
-   "caption": "A las 2 de la mañana nadie de tu equipo contesta. Tu tienda sí puede.\n\nPantalla recreada con datos de ejemplo.\n\n#ecommercemexico #automatizacion",
+   "caption": "¿Cuántas ventas se te van de noche? Escríbenos por DM y lo revisamos con tus números.\n\nUn bot conectado al inventario de tu tienda en línea contesta por WhatsApp o en tu página en segundos, con tus precios y tus tiempos de envío. El cliente paga sin esperar a que abra la oficina.\n\nPantalla recreada con datos de ejemplo.\n\n#ecommercemexico #tiendaenlinea #automatizacion",
    "etiqueta_ia": true,
    "requiere_permiso": false,
    "permiso_otorgado": null
@@ -61,7 +61,7 @@
    "slug": "18-cobranza-sola",
    "fecha": "2026-12-18",
    "slides": 5,
-   "caption": "La cobranza no falla por falta de ganas. Falla porque depende de que alguien se acuerde.\n\nFechas de ejemplo.\n\n#cobranza #pymesmexico",
+   "caption": "Día 0 vence la factura. Día 9 ya está pagada, y nadie de tu equipo tuvo que acordarse.\n\nLa persona que cobra casi siempre también vende y atiende, así que el recordatorio se queda para después.\n\nUn flujo de cobranza automática revisa cada mañana qué facturas vencieron, manda el recordatorio con el tono de tu empresa y se detiene cuando el cliente paga. Los casos delicados te los pasa a ti.\n\n¿Cuánto tienes por cobrar hoy? Escríbenos por DM y lo revisamos.\n\nFechas de ejemplo.\n\n#cobranza #pymesmexico #automatizacion",
    "requiere_permiso": false,
    "permiso_otorgado": null
   },
@@ -69,7 +69,7 @@
    "slug": "09-si-el-bot-contesta-mal",
    "fecha": "2026-12-21",
    "slides": 7,
-   "caption": "La pregunta que más nos hacen antes de poner un bot en una tienda.\n\nUn bot sin límites es un riesgo. Uno con límites claros contesta lo de siempre y le pasa a tu equipo lo que importa.\n\n#atencionalcliente #inteligenciaartificial",
+   "caption": "\"¿Y si el bot le contesta mal a un cliente?\" Es lo primero que nos preguntan los dueños de tiendas en línea.\n\nPuede pasar. Por eso un chatbot para tu tienda necesita límites: contesta solo con tu catálogo y tus políticas, le pasa a una persona lo que no sabe y nunca decide descuentos ni devoluciones.\n\nGuárdalo para cuando te ofrezcan uno.\n\n#chatbot #atencionalcliente #ecommercemexico",
    "requiere_permiso": false,
    "permiso_otorgado": null
   },
@@ -77,7 +77,7 @@
    "slug": "17-reporte-208",
    "fecha": "2026-12-22",
    "slides": 5,
-   "caption": "4 horas a la semana son 208 al año: 26 días de trabajo armando el mismo reporte.\n\nSi los pasos siempre son iguales, se puede armar solo.\n\n#pymesmexico #automatizacion",
+   "caption": "4 horas a la semana armando el mismo reporte son 208 al año: 26 días completos de una persona.\n\nBajar ventas, copiar a Excel, cruzar con inventario, dar formato y mandarlo. Igual cada lunes, y llega tarde: si algo se cayó el martes, te enteras seis días después.\n\nUn reporte de ventas automático llega solo a la hora que digas y te avisa el día que un número se sale de lo normal.\n\nMándaselo a quien lo arma cada lunes.\n\n#reportes #pymesmexico #automatizacion",
    "requiere_permiso": false,
    "permiso_otorgado": null
   }
