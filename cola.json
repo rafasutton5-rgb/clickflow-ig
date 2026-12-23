@@ -91,6 +91,17 @@
    "etiqueta_ia": true,
    "requiere_permiso": false,
    "permiso_otorgado": null
+  },
+  {
+   "slug": "25-no-le-quites-los-ojos",
+   "fecha": "2026-12-22",
+   "tipo": "reel",
+   "video": "reel.mp4",
+   "portada": "portada.jpg",
+   "caption": "¿Viste el número de arriba, o te quedaste viendo la pelotita?\n\nAsí se va el dinero en trabajo a mano: nadie lo nota porque todos se ven ocupados.\n\nLa cuenta del ejemplo: una persona que gana $14,000 al mes y pasa 17 horas a la semana copiando datos, persiguiendo pagos y contestando lo mismo. Son unos $57,000 al año, solo de sueldo.\n\nSomos Click Flow. Encontramos esas horas en tu empresa y se las pasamos a un sistema hecho a tu medida.\n\nMándaselo a quien se la pasa copiando y pegando.\n\nLas personas del video son modelos de archivo.\n\n#automatizacion #empresasmexicanas #productividad #pymesmexico",
+   "etiqueta_ia": true,
+   "requiere_permiso": false,
+   "permiso_otorgado": null
   }
  ]
 }
