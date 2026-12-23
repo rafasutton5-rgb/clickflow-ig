@@ -80,6 +80,17 @@
    "caption": "4 horas a la semana armando el mismo reporte son 208 al año: 26 días completos de una persona.\n\nBajar ventas, copiar a Excel, cruzar con inventario, dar formato y mandarlo. Igual cada lunes, y llega tarde: si algo se cayó el martes, te enteras seis días después.\n\nUn reporte de ventas automático llega solo a la hora que digas y te avisa el día que un número se sale de lo normal.\n\nMándaselo a quien lo arma cada lunes.\n\n#reportes #pymesmexico #automatizacion",
    "requiere_permiso": false,
    "permiso_otorgado": null
+  },
+  {
+   "slug": "24-hormigas",
+   "fecha": "2026-12-22",
+   "tipo": "reel",
+   "video": "reel.mp4",
+   "portada": "portada.jpg",
+   "caption": "Cuatro de cada diez hormigas no hacen nada. Y hay una buena razón.\n\nInvestigadores de la Universidad de Arizona marcaron hormigas una por una y las grabaron: cerca del 40% estaba casi siempre quieta. Luego sacaron a las más trabajadoras, y las quietas entraron a cubrirlas.\n\nEn muchas empresas pasa al revés. Todos están ocupados copiando datos, persiguiendo pagos y armando el reporte del lunes. Cuando llega el cliente grande, no hay quien lo atienda.\n\nSomos Click Flow. Hacemos automatizaciones a la medida: lo repetitivo lo hace un sistema y tu equipo recupera ese espacio.\n\n¿Qué harías tú con esas horas? Cuéntanos en los comentarios.\n\nEl dato sale de colonias de Temnothorax rugatulus (Charbonneau, Sasaki y Dornhaus, PLOS ONE, 2017). Las imágenes son de otras especies y las personas son modelos de archivo.\nVideo de hormigas: Gribkov y Basile Morin, Wikimedia Commons, CC BY 4.0, recortado.\n\n#automatizacion #empresasmexicanas #productividad #pymesmexico",
+   "etiqueta_ia": true,
+   "requiere_permiso": false,
+   "permiso_otorgado": null
   }
  ]
 }
