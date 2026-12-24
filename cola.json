@@ -113,6 +113,17 @@
    "etiqueta_ia": true,
    "requiere_permiso": false,
    "permiso_otorgado": null
+  },
+  {
+   "slug": "27-avion",
+   "fecha": "2026-12-23",
+   "tipo": "reel",
+   "video": "reel.mp4",
+   "portada": "portada.jpg",
+   "caption": "¿Tú dónde le habrías puesto el blindaje?\n\nEn la Segunda Guerra revisaban los aviones que regresaban y casi todos traían hoyos en las alas, el fuselaje y la cola. Lo lógico era reforzar ahí. El matemático Abraham Wald vio lo que faltaba: los que recibían el golpe en el motor no volvían para que alguien los revisara.\n\nEn un negocio pasa igual. Conoces al que compra y al que se queja. El que preguntó y nunca volvió, o el que compraba cada mes y dejó de hacerlo, no aparece en ningún reporte.\n\nEn Click Flow buscamos eso que no estás viendo y construimos el sistema que lo atiende.\n\n¿Cómo te enteras tú de que un cliente se fue? Cuéntanos en los comentarios.\n\nLa anécdota se ha adornado con los años; la base es el trabajo de Wald de 1943 sobre daños en aviones que regresaron. Los puntos son un esquema, no datos reales. Las personas son modelos de archivo.\nFoto del avión: Fuerza Aérea de EE. UU. Película: Memphis Belle (1944). Dominio público.\n\n#negociosmexico #empresasmexicanas #ventas #inteligenciaartificial",
+   "etiqueta_ia": true,
+   "requiere_permiso": false,
+   "permiso_otorgado": null
   }
  ]
 }
