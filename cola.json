@@ -159,6 +159,17 @@
    "permiso_otorgado": null
   },
   {
+   "slug": "37-cobrar-da-pena",
+   "fecha": "2026-12-29",
+   "tipo": "reel",
+   "video": "reel.mp4",
+   "portada": "portada.jpg",
+   "caption": "En Click Flow te ayudamos a cobrar a tiempo, sin andar persiguiendo a nadie. Escríbenos.\n\n#mayoristas #distribuidores #cobranza #negociosmexico",
+   "etiqueta_ia": true,
+   "requiere_permiso": false,
+   "permiso_otorgado": null
+  },
+  {
    "slug": "34-diciembre",
    "fecha": "2026-12-31",
    "tipo": "reel",
