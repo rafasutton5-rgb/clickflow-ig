@@ -146,6 +146,17 @@
    "etiqueta_ia": true,
    "requiere_permiso": false,
    "permiso_otorgado": null
+  },
+  {
+   "slug": "31-cuco",
+   "fecha": "2026-12-28",
+   "tipo": "reel",
+   "video": "reel.mp4",
+   "portada": "portada.jpg",
+   "caption": "En Click Flow construimos sistemas que revisan antes de que pagues. Escríbenos.\n\n#diadelosinocentes #datoscuriosos #negociosmexico #empresasmexicanas",
+   "etiqueta_ia": true,
+   "requiere_permiso": false,
+   "permiso_otorgado": null
   }
  ]
 }
