@@ -126,17 +126,6 @@
    "permiso_otorgado": null
   },
   {
-   "slug": "30-punto-ciego",
-   "fecha": "2026-12-27",
-   "tipo": "reel",
-   "video": "reel.mp4",
-   "portada": "portada.jpg",
-   "caption": "En Click Flow encontramos los puntos ciegos de tu negocio y construimos la solución. Escríbenos.\n\n#ilusionoptica #datoscuriosos #negociosmexico #emprendedoresmexico",
-   "etiqueta_ia": true,
-   "requiere_permiso": false,
-   "permiso_otorgado": null
-  },
-  {
    "slug": "31-cuco",
    "fecha": "2026-12-28",
    "tipo": "reel",
@@ -187,6 +176,17 @@
    "video": "reel.mp4",
    "portada": "portada.jpg",
    "caption": "En Click Flow construimos sistemas que resuelven lo de diario para que tu negocio no dependa de ti. Escríbenos.\n\n#datoscuriosos #emprendedoresmexico #negociosmexico #automatizacion",
+   "etiqueta_ia": true,
+   "requiere_permiso": false,
+   "permiso_otorgado": null
+  },
+  {
+   "slug": "30-punto-ciego",
+   "fecha": "2027-01-05",
+   "tipo": "reel",
+   "video": "reel.mp4",
+   "portada": "portada.jpg",
+   "caption": "En Click Flow encontramos los puntos ciegos de tu negocio y construimos la solución. Escríbenos.\n\n#ilusionoptica #datoscuriosos #negociosmexico #emprendedoresmexico",
    "etiqueta_ia": true,
    "requiere_permiso": false,
    "permiso_otorgado": null
