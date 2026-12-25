@@ -170,6 +170,17 @@
    "permiso_otorgado": null
   },
   {
+   "slug": "38-tres-de-la-manana",
+   "fecha": "2026-12-30",
+   "tipo": "reel",
+   "video": "reel.mp4",
+   "portada": "portada.jpg",
+   "caption": "En Click Flow construimos sistemas que trabajan mientras duermes. ¿Qué te gustaría encontrar hecho mañana?\n\n#automatizacion #emprendedoresmexico #negociosmexico #inteligenciaartificial",
+   "etiqueta_ia": true,
+   "requiere_permiso": false,
+   "permiso_otorgado": null
+  },
+  {
    "slug": "34-diciembre",
    "fecha": "2026-12-31",
    "tipo": "reel",
