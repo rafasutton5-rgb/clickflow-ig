@@ -137,17 +137,6 @@
    "permiso_otorgado": null
   },
   {
-   "slug": "32-cuervo",
-   "fecha": "2026-12-29",
-   "tipo": "reel",
-   "video": "reel.mp4",
-   "portada": "portada.jpg",
-   "caption": "En Click Flow construimos el sistema que sí se acuerda de tus clientes. Escríbenos.\n\n#datoscuriosos #ventas #negociosmexico #emprendedoresmexico",
-   "etiqueta_ia": true,
-   "requiere_permiso": false,
-   "permiso_otorgado": null
-  },
-  {
    "slug": "33-delfin",
    "fecha": "2026-12-30",
    "tipo": "reel",
@@ -187,6 +176,17 @@
    "video": "reel.mp4",
    "portada": "portada.jpg",
    "caption": "En Click Flow encontramos los puntos ciegos de tu negocio y construimos la solución. Escríbenos.\n\n#ilusionoptica #datoscuriosos #negociosmexico #emprendedoresmexico",
+   "etiqueta_ia": true,
+   "requiere_permiso": false,
+   "permiso_otorgado": null
+  },
+  {
+   "slug": "32-cuervo",
+   "fecha": "2027-01-08",
+   "tipo": "reel",
+   "video": "reel.mp4",
+   "portada": "portada.jpg",
+   "caption": "En Click Flow construimos el sistema que sí se acuerda de tus clientes. Escríbenos.\n\n#datoscuriosos #ventas #negociosmexico #emprendedoresmexico",
    "etiqueta_ia": true,
    "requiere_permiso": false,
    "permiso_otorgado": null
