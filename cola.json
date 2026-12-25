@@ -126,6 +126,17 @@
    "permiso_otorgado": null
   },
   {
+   "slug": "35-carrito",
+   "fecha": "2026-12-26",
+   "tipo": "reel",
+   "video": "reel.mp4",
+   "portada": "portada.jpg",
+   "caption": "En Click Flow te ayudamos a recuperar las ventas que se quedan a medias. Escríbenos CARRITO.\n\n#tiendaenlinea #ecommercemexico #ventasonline #negociosmexico",
+   "etiqueta_ia": true,
+   "requiere_permiso": false,
+   "permiso_otorgado": null
+  },
+  {
    "slug": "31-cuco",
    "fecha": "2026-12-28",
    "tipo": "reel",
