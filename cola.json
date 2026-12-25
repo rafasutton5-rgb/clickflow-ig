@@ -126,17 +126,6 @@
    "permiso_otorgado": null
   },
   {
-   "slug": "29-pulpo",
-   "fecha": "2026-12-26",
-   "tipo": "reel",
-   "video": "reel.mp4",
-   "portada": "portada.jpg",
-   "caption": "En Click Flow construimos sistemas que resuelven lo de diario para que tu negocio no dependa de ti. Escríbenos.\n\n#datoscuriosos #emprendedoresmexico #negociosmexico #automatizacion",
-   "etiqueta_ia": true,
-   "requiere_permiso": false,
-   "permiso_otorgado": null
-  },
-  {
    "slug": "30-punto-ciego",
    "fecha": "2026-12-27",
    "tipo": "reel",
@@ -187,6 +176,17 @@
    "video": "reel.mp4",
    "portada": "portada.jpg",
    "caption": "En Click Flow te ayudamos a cambiar lo que sigue igual nada más por costumbre. Escríbenos.\n\n#añonuevo #datoscuriosos #negociosmexico #emprendedoresmexico",
+   "etiqueta_ia": true,
+   "requiere_permiso": false,
+   "permiso_otorgado": null
+  },
+  {
+   "slug": "29-pulpo",
+   "fecha": "2027-01-02",
+   "tipo": "reel",
+   "video": "reel.mp4",
+   "portada": "portada.jpg",
+   "caption": "En Click Flow construimos sistemas que resuelven lo de diario para que tu negocio no dependa de ti. Escríbenos.\n\n#datoscuriosos #emprendedoresmexico #negociosmexico #automatizacion",
    "etiqueta_ia": true,
    "requiere_permiso": false,
    "permiso_otorgado": null
