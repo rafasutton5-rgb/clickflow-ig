@@ -179,6 +179,17 @@
    "etiqueta_ia": false,
    "requiere_permiso": false,
    "permiso_otorgado": null
+  },
+  {
+   "slug": "40-tetris",
+   "fecha": "2027-01-04",
+   "tipo": "reel",
+   "video": "reel.mp4",
+   "portada": "portada.jpg",
+   "caption": "En Click Flow construimos el sistema que resuelve el Tetris de tu negocio. ¿Cuál es el tuyo? Escríbenos.\n\n#importadores #logistica #negociosmexico #inteligenciaartificial",
+   "etiqueta_ia": true,
+   "requiere_permiso": false,
+   "permiso_otorgado": null
   }
  ]
 }
