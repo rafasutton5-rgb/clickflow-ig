@@ -168,6 +168,17 @@
    "etiqueta_ia": true,
    "requiere_permiso": false,
    "permiso_otorgado": null
+  },
+  {
+   "slug": "42-visto",
+   "fecha": "2027-01-02",
+   "tipo": "reel",
+   "video": "reel.mp4",
+   "portada": "portada.jpg",
+   "caption": "Mándaselo a quien contesta los mensajes. En Click Flow construimos el sistema que responde a tiempo.\n\n#ventasonline #negociosmexico #emprendedoresmexico #atencionalcliente",
+   "etiqueta_ia": false,
+   "requiere_permiso": false,
+   "permiso_otorgado": null
   }
  ]
 }
