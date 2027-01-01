@@ -192,6 +192,17 @@
    "permiso_otorgado": null
   },
   {
+   "slug": "39-bolita",
+   "fecha": "2026-12-31",
+   "tipo": "reel",
+   "video": "reel.mp4",
+   "portada": "portada.jpg",
+   "caption": "En Click Flow encontramos la pieza que le falta a tu negocio y la construimos. Conócenos en clickflow.mx (enlace en el perfil).\n\n#automatizacion #negociosmexico #emprendedoresmexico #inteligenciaartificial",
+   "etiqueta_ia": true,
+   "requiere_permiso": false,
+   "permiso_otorgado": null
+  },
+  {
    "slug": "29-pulpo",
    "fecha": "2027-01-02",
    "tipo": "reel",
