@@ -300,6 +300,17 @@
    "etiqueta_ia": true,
    "requiere_permiso": false,
    "permiso_otorgado": null
+  },
+  {
+   "slug": "59-almacen",
+   "fecha": "2027-01-08",
+   "tipo": "reel",
+   "video": "reel.mp4",
+   "portada": "portada.jpg",
+   "caption": "Míralo hasta que cuadre. ¿Hace cuánto no cuadra el tuyo?\n\n#negociosmexico #automatizacion #emprendedoresmexico #sistemasalamedida",
+   "etiqueta_ia": false,
+   "requiere_permiso": false,
+   "permiso_otorgado": null
   }
  ]
 }
