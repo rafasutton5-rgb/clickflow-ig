@@ -181,6 +181,17 @@
    "permiso_otorgado": null
   },
   {
+   "slug": "50-plano3d",
+   "fecha": "2027-01-02",
+   "tipo": "reel",
+   "video": "reel.mp4",
+   "portada": "portada.jpg",
+   "caption": "Subes un plano, sale el render con todo y precio. ¿Qué cotizarías tú?\n\n#negociosmexico #automatizacion #emprendedoresmexico #sistemasalamedida",
+   "etiqueta_ia": false,
+   "requiere_permiso": false,
+   "permiso_otorgado": null
+  },
+  {
    "slug": "40-tetris",
    "fecha": "2027-01-04",
    "tipo": "reel",
