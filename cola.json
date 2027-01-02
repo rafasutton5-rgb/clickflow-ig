@@ -192,6 +192,17 @@
    "permiso_otorgado": null
   },
   {
+   "slug": "51-slots",
+   "fecha": "2027-01-03",
+   "tipo": "reel",
+   "video": "reel.mp4",
+   "portada": "portada.jpg",
+   "caption": "Comenta el que te salió. Sí lo construimos.\n\n#negociosmexico #automatizacion #emprendedoresmexico #sistemasalamedida",
+   "etiqueta_ia": false,
+   "requiere_permiso": false,
+   "permiso_otorgado": null
+  },
+  {
    "slug": "40-tetris",
    "fecha": "2027-01-04",
    "tipo": "reel",
