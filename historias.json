@@ -1,0 +1,39 @@
+{
+ "historias": [
+  {
+   "fecha": "2027-01-02",
+   "archivo": "historias/2027-01-02.mp4",
+   "tipo": "video"
+  },
+  {
+   "fecha": "2027-01-03",
+   "archivo": "historias/2027-01-03.jpg",
+   "tipo": "imagen"
+  },
+  {
+   "fecha": "2027-01-04",
+   "archivo": "historias/2027-01-04.jpg",
+   "tipo": "imagen"
+  },
+  {
+   "fecha": "2027-01-05",
+   "archivo": "historias/2027-01-05.jpg",
+   "tipo": "imagen"
+  },
+  {
+   "fecha": "2027-01-06",
+   "archivo": "historias/2027-01-06.jpg",
+   "tipo": "imagen"
+  },
+  {
+   "fecha": "2027-01-07",
+   "archivo": "historias/2027-01-07.jpg",
+   "tipo": "imagen"
+  },
+  {
+   "fecha": "2027-01-08",
+   "archivo": "historias/2027-01-08.jpg",
+   "tipo": "imagen"
+  }
+ ]
+}
