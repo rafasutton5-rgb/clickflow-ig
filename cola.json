@@ -203,6 +203,17 @@
    "permiso_otorgado": null
   },
   {
+   "slug": "45-excel-de-papel",
+   "fecha": "2027-01-02",
+   "tipo": "reel",
+   "video": "reel.mp4",
+   "portada": "portada.jpg",
+   "caption": "En ClickFlow sacamos a tu empresa del Excel y la ponemos a trabajar sola. Escríbenos.\n\n#automatizacion #excel #negociosmexico #emprendedoresmexico",
+   "etiqueta_ia": true,
+   "requiere_permiso": false,
+   "permiso_otorgado": null
+  },
+  {
    "slug": "51-slots",
    "fecha": "2027-01-03",
    "tipo": "reel",
