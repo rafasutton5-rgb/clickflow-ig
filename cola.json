@@ -432,6 +432,17 @@
    "etiqueta_ia": false,
    "requiere_permiso": false,
    "permiso_otorgado": null
+  },
+  {
+   "slug": "71-zoom",
+   "fecha": "2027-01-14",
+   "tipo": "reel",
+   "video": "reel.mp4",
+   "portada": "portada.jpg",
+   "caption": "Tu próximo cliente está en algún lado. Lo encontramos.\n\n#negociosmexico #automatizacion #emprendedoresmexico #sistemasalamedida",
+   "etiqueta_ia": false,
+   "requiere_permiso": false,
+   "permiso_otorgado": null
   }
  ]
 }
