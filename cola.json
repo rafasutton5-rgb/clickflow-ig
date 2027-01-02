@@ -192,6 +192,17 @@
    "permiso_otorgado": null
   },
   {
+   "slug": "45-desde-la-playa",
+   "fecha": "2027-01-02",
+   "tipo": "reel",
+   "video": "reel.mp4",
+   "portada": "portada.jpg",
+   "caption": "En Click Flow construimos el sistema que trabaja solo mientras tú estás en otro lado. Escríbenos.\n\n#automatizacion #inteligenciaartificial #negociosmexico #emprendedoresmexico",
+   "etiqueta_ia": true,
+   "requiere_permiso": false,
+   "permiso_otorgado": null
+  },
+  {
    "slug": "51-slots",
    "fecha": "2027-01-03",
    "tipo": "reel",
