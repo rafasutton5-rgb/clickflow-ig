@@ -399,6 +399,17 @@
    "etiqueta_ia": false,
    "requiere_permiso": false,
    "permiso_otorgado": null
+  },
+  {
+   "slug": "68-encuentra",
+   "fecha": "2027-01-12",
+   "tipo": "reel",
+   "video": "reel.mp4",
+   "portada": "portada.jpg",
+   "caption": "¿En cuántos segundos lo viste?\n\n#negociosmexico #automatizacion #emprendedoresmexico #sistemasalamedida",
+   "etiqueta_ia": false,
+   "requiere_permiso": false,
+   "permiso_otorgado": null
   }
  ]
 }
