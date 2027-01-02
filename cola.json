@@ -366,6 +366,17 @@
    "etiqueta_ia": true,
    "requiere_permiso": false,
    "permiso_otorgado": null
+  },
+  {
+   "slug": "65-lunes98",
+   "fecha": "2027-01-11",
+   "tipo": "reel",
+   "video": "reel.mp4",
+   "portada": "portada.jpg",
+   "caption": "Error 404: ganas.\n\n#negociosmexico #automatizacion #emprendedoresmexico #sistemasalamedida",
+   "etiqueta_ia": false,
+   "requiere_permiso": false,
+   "permiso_otorgado": null
   }
  ]
 }
