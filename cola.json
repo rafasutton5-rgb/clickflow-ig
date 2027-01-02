@@ -225,6 +225,17 @@
    "permiso_otorgado": null
   },
   {
+   "slug": "53-wrapped",
+   "fecha": "2027-01-04",
+   "tipo": "reel",
+   "video": "reel.mp4",
+   "portada": "portada.jpg",
+   "caption": "Etiqueta a quien siempre dice «ahorita lo veo».\n\n#negociosmexico #automatizacion #emprendedoresmexico #sistemasalamedida",
+   "etiqueta_ia": false,
+   "requiere_permiso": false,
+   "permiso_otorgado": null
+  },
+  {
    "slug": "41-transbordos",
    "fecha": "2027-01-06",
    "tipo": "reel",
