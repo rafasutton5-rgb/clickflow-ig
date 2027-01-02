@@ -454,6 +454,17 @@
    "etiqueta_ia": false,
    "requiere_permiso": false,
    "permiso_otorgado": null
+  },
+  {
+   "slug": "73-segundos",
+   "fecha": "2027-01-15",
+   "tipo": "reel",
+   "video": "reel.mp4",
+   "portada": "portada.jpg",
+   "caption": "Una hora al día parece poco. Haz la cuenta.\n\n#negociosmexico #automatizacion #emprendedoresmexico #sistemasalamedida",
+   "etiqueta_ia": false,
+   "requiere_permiso": false,
+   "permiso_otorgado": null
   }
  ]
 }
