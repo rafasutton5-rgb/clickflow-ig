@@ -278,6 +278,17 @@
    "etiqueta_ia": false,
    "requiere_permiso": false,
    "permiso_otorgado": null
+  },
+  {
+   "slug": "57-sepuede",
+   "fecha": "2027-01-07",
+   "tipo": "reel",
+   "video": "reel.mp4",
+   "portada": "portada.jpg",
+   "caption": "Pregúntanos el tuyo. Lo más seguro es que sí.\n\n#negociosmexico #automatizacion #emprendedoresmexico #sistemasalamedida",
+   "etiqueta_ia": false,
+   "requiere_permiso": false,
+   "permiso_otorgado": null
   }
  ]
 }
