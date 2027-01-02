@@ -377,6 +377,17 @@
    "etiqueta_ia": false,
    "requiere_permiso": false,
    "permiso_otorgado": null
+  },
+  {
+   "slug": "66-compu-sola",
+   "fecha": "2027-01-11",
+   "tipo": "reel",
+   "video": "reel.mp4",
+   "portada": "portada.jpg",
+   "caption": "Ya acabó y son las 12. ¿Qué dejarías haciendo a la tuya?\n\n#negociosmexico #automatizacion #emprendedoresmexico #sistemasalamedida",
+   "etiqueta_ia": true,
+   "requiere_permiso": false,
+   "permiso_otorgado": null
   }
  ]
 }
